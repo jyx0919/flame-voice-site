@@ -1,0 +1,201 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>2026W52 1221-1227 · Flame 产品真实心声周报</title><style>
+:root{
+  --bg:#eef2f8; --card:#ffffff; --line:#e6eaf2; --line-soft:#eef2f7;
+  --ink:#1f2937; --ink-2:#475569; --muted:#8492a6;
+  --blue:#2563eb; --blue-2:#3b82f6; --blue-soft:#eaf1ff; --tile:#f2f5fb;
+  --up:#e5484d; --down:#12a150; --pill-bg:#f1f5f9; --pill-line:#e2e8f0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.65;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+.page{max-width:1060px;margin:0 auto;padding:22px 22px 56px}
+/* 顶部栏 */
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;padding:4px 2px 14px}
+.brand{display:flex;gap:12px;align-items:flex-start;min-width:0}
+.logo{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);display:flex;align-items:center;justify-content:center;flex:0 0 auto;box-shadow:0 2px 6px rgba(37,99,235,.28)}
+.logo svg{width:20px;height:20px;display:block}
+.topbar h1{margin:0;font-size:20px;font-weight:700;letter-spacing:.2px;line-height:1.35;color:#111827}
+.subtitle{margin:2px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
+.top-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.week-select{appearance:none;-webkit-appearance:none;height:38px;min-width:190px;padding:0 34px 0 13px;cursor:pointer;
+  border:1px solid var(--pill-line);border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%236b7280' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center/10px;
+  font:500 13.5px/1 inherit;color:var(--ink);box-shadow:0 1px 2px rgba(16,24,40,.04);font-family:inherit}
+.week-select:focus{outline:2px solid #bfdbfe;border-color:var(--blue-2)}
+/* Tab 页签 */
+.tabs{display:flex;gap:28px;border-bottom:1px solid #dde4ee;margin:2px 2px 18px;overflow-x:auto}
+.tab{position:relative;padding:9px 2px 11px;font-size:14px;color:#64748b;font-weight:500;white-space:nowrap;
+  background:none;border:none;cursor:pointer;font-family:inherit;line-height:inherit}
+.tab:hover{color:var(--ink)}
+.tab.active{color:var(--blue);font-weight:600}
+.tab.active::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2.5px;border-radius:2px;background:var(--blue)}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+.tab-panel:focus{outline:none}
+/* 卡片 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.section{margin-top:16px}
+.sec-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 10px;flex-wrap:wrap}
+.sec-title h2{margin:0;font-size:15.5px;font-weight:600;color:#111827}
+.sec-title span{font-size:12px;color:var(--muted)}
+/* 统计磁贴 */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stat{background:var(--tile);border-radius:10px;padding:15px 18px 14px;min-width:0}
+.stat-label{font-size:12.5px;color:#64748b}
+.stat-value{font-size:30px;font-weight:700;line-height:1.3;margin-top:5px;letter-spacing:-.3px;color:#0f172a;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stat-value.text{font-size:23px;letter-spacing:0}
+.stat-value .unit{font-size:13px;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
+.stat-delta{margin-top:3px;font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.delta{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.delta.up{color:var(--up)}
+.delta.down{color:var(--down)}
+.delta.flat{color:var(--muted);font-weight:500}
+.stat-note{margin-top:7px;font-size:12px;color:var(--muted);line-height:1.55}
+/* 概览表格 */
+.table-card{overflow:hidden;margin-top:12px}
+.table-head{padding:14px 20px 6px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.table-head h2{margin:0;font-size:15.5px;font-weight:600;color:#111827}
+.table-head span{font-size:12px;color:var(--muted)}
+table.grid{width:100%;border-collapse:collapse}
+.grid th{font-size:12px;font-weight:500;color:#7b889b;text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.grid td{padding:9px 12px;border-bottom:1px solid var(--line-soft);font-size:13.5px;vertical-align:middle}
+.grid th:first-child,.grid td:first-child{padding-left:20px}
+.grid th:last-child,.grid td:last-child{padding-right:20px}
+.grid th.num,.grid td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.grid tbody tr:last-child td{border-bottom:none}
+.grid .col-rank{width:42px;color:var(--muted)}
+.grid .col-count{width:88px}
+.grid .col-pct{width:74px}
+.grid .col-bar{width:190px}
+.grid td.delta-cell{width:90px;text-align:right;white-space:nowrap}
+.grid tbody tr.zero td{color:#9aa7b9}
+.grid tbody tr.zero .cat-name{color:#8b98ab}
+.cat-cell{display:flex;align-items:center;gap:8px;min-width:0}
+.cat-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+a.cat-link{color:inherit;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer}
+a.cat-link:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+a.cat-link:focus-visible{outline:2px solid #bfdbfe;outline-offset:2px;border-radius:4px}
+.mini-bar{height:6px;border-radius:4px;background:#edf1f7;overflow:hidden}
+.mini-bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#93c5fd,#3b82f6)}
+.grid tfoot td{border-top:1px solid var(--line);border-bottom:none;padding-top:11px;padding-bottom:11px;font-size:13px;font-weight:600;background:#fafcff;color:#334155}
+.table-foot{padding:8px 20px 11px;font-size:12px;color:var(--muted);border-top:1px dashed var(--line);line-height:1.6}
+/* 分类明细卡片 */
+.cat-card{padding:17px 22px 5px;margin-top:14px;scroll-margin-top:14px}
+.cat-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line-soft)}
+.cat-title{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0}
+.cat-rank{font-size:17px;font-weight:700;color:#111827}
+.cat-title h3{margin:0;font-size:17px;font-weight:600;color:#111827}
+.cat-desc{font-size:12.5px;color:var(--muted)}
+.cat-pills{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--pill-bg);color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pill.blue{background:var(--blue-soft);color:var(--blue);font-weight:600}
+.pill .delta{margin-left:4px}
+.voice{padding:14px 0;border-bottom:1px solid var(--line-soft)}
+.voice:last-child{border-bottom:none;padding-bottom:16px}
+.voice-head{display:flex;align-items:center;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.serial{font-family:"SFMono-Regular",Consolas,"Cascadia Mono",Menlo,monospace;font-size:12px;font-weight:500;color:#1d4ed8;
+  background:var(--blue-soft);border-radius:6px;padding:2px 8px;letter-spacing:.3px;white-space:nowrap}
+.voice-time{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.voice-content{margin:0;font-size:14px;color:#273244;line-height:1.75;overflow-wrap:anywhere}
+.voice-content.empty-text{color:var(--muted)}
+.voice-summary{margin:0 0 9px;padding:8px 12px;font-size:13.5px;line-height:1.7;color:#334155;background:#f7f9fc;
+  border-left:3px solid var(--blue-2);border-radius:0 8px 8px 0;overflow-wrap:anywhere}
+.summary-label{display:inline-block;font-size:11.5px;font-weight:600;color:var(--blue);background:var(--blue-soft);
+  border-radius:4px;padding:1px 6px;margin-right:7px;vertical-align:1px;line-height:1.6}
+.shots{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.shots img{width:208px;height:117px;object-fit:cover;border-radius:8px;border:1px solid #dde3ec;cursor:zoom-in;display:block;
+  background:#eef2f8;transition:transform .15s ease,box-shadow .15s ease}
+.shots img:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,23,42,.12)}
+/* 空周提示 */
+.empty-card{padding:52px 24px 44px;text-align:center;margin-top:12px}
+.empty-icon{width:60px;height:60px;border-radius:16px;background:var(--blue-soft);color:var(--blue);display:inline-flex;align-items:center;justify-content:center;margin-bottom:14px}
+.empty-icon svg{width:28px;height:28px;display:block}
+.empty-week-tag{display:inline-block;margin-bottom:12px;font-size:12px;color:var(--blue);background:var(--blue-soft);padding:3px 11px;border-radius:999px;font-weight:500;font-variant-numeric:tabular-nums}
+.empty-card h3{margin:0 0 6px;font-size:17px;font-weight:600;color:#111827}
+.empty-card p{margin:0;font-size:13px;color:var(--muted);line-height:1.75}
+.empty-card .empty-hint{margin-top:6px;font-size:12px;color:#9aa7b9}
+.zero-details{max-width:600px;margin:24px auto 0;text-align:center}
+.zero-details summary{cursor:pointer;list-style:none;color:#64748b;font-size:12.5px}
+.zero-details summary::-webkit-details-marker{display:none}
+.zero-details summary::after{content:" ▾";color:#94a3b8}
+.zero-details[open] summary::after{content:" ▴"}
+.zero-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.zero-chip{font-size:12px;background:var(--tile);border-radius:999px;padding:4px 11px;color:#64748b;white-space:nowrap}
+.zero-chip b{color:#94a3b8;font-weight:500;margin-left:5px;font-variant-numeric:tabular-nums}
+/* 历史存档 */
+.archive-card{overflow:hidden}
+.archive-card table.grid td{font-size:13px}
+.cur-tag{font-size:11.5px;color:var(--blue);background:var(--blue-soft);padding:2px 9px;border-radius:999px;white-space:nowrap;font-weight:500}
+.go{color:var(--blue);text-decoration:none;font-weight:500;white-space:nowrap}
+.go:hover{text-decoration:underline}
+.archive-table tr.current td{background:#f8fbff}
+/* 页脚 */
+.foot{margin-top:22px;padding:6px 2px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#94a3b8}
+/* 大图预览 */
+dialog#lightbox{border:none;padding:0;background:transparent;max-width:min(92vw,1100px);max-height:92vh}
+dialog#lightbox::backdrop{background:rgba(15,23,42,.84)}
+dialog#lightbox img{display:block;max-width:100%;max-height:86vh;border-radius:12px;margin:0 auto;background:#0f172a}
+@media (max-width:720px){
+  .page{padding:16px 14px 44px}
+  .stats{grid-template-columns:1fr}
+  .stat-value{font-size:26px}
+  .stat-value.text{font-size:21px}
+  .grid th,.grid td{padding-left:10px;padding-right:10px}
+  .grid th:first-child,.grid td:first-child{padding-left:14px;width:30px}
+  .grid th:last-child,.grid td:last-child{padding-right:14px}
+  .grid .col-bar{display:none}
+  .grid td.delta-cell{width:auto}
+  .grid th.num,.grid td.num{padding-left:6px;padding-right:6px}
+  .cat-card{padding:15px 15px 4px}
+  .cat-desc{display:none}
+  .shots img{width:calc(50% - 5px);height:auto;aspect-ratio:16/9}
+  .tabs{gap:22px}
+  .top-actions{width:100%}
+  .week-select{flex:1;min-width:0}
+  .table-head,.table-foot{padding-left:14px;padding-right:14px}
+  .archive-card .col-cover{display:none}
+}
+@media print{
+  body{background:#fff}
+  .page{max-width:none;padding:0}
+  .card,.stat{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .tabs{display:none}
+  .cat-card,.voice,.table-card{break-inside:avoid}
+}
+</style><script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script></head><body><div class="page" id="top"><header class="topbar"><div class="brand"><span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.7 2.1c.5 3.2-1.3 4.9-2.7 6.4-1.4 1.6-2.5 3-2.5 5.2a4.5 4.5 0 0 0 9 0c0-1.9-.9-3.4-1.9-4.7-.4 1.1-1 1.9-1.8 2.4.5-3 .4-6.3-.1-9.3Z" fill="#fff"/></svg></span><div><h1>Flame 产品真实心声周报</h1><p class="subtitle">2026W52 1221-1227（上一完整自然周）· 匿名收集 · 按建议方向汇总</p></div></div><div class="top-actions"><select class="week-select" id="week-select" aria-label="切换周次"><option value="Flame产品真实心声周报_2026W52_1221-1227.html" selected>2026W52 1221-1227</option><option value="Flame产品真实心声周报_2026W51_1214-1220.html">2026W51 1214-1220</option></select></div></header><nav class="tabs" role="tablist" aria-label="页面导航"><button type="button" class="tab active" role="tab" aria-selected="true" data-tab="report">周报</button><button type="button" class="tab" role="tab" aria-selected="false" data-tab="archive">历史存档</button></nav><div class="tab-panel active" id="panel-report" role="tabpanel"><section id="overview"><div class="stats"><div class="stat"><div class="stat-label">本周新增建议（条）</div><div class="stat-value">7</div><div class="stat-delta"><span class="delta up">↑ +7</span><span>较 2026W51（上周 0 条）</span></div><div class="stat-note">统计区间 2026/12/21 – 2026/12/27（周一至周日，UTC+8）</div></div><div class="stat"><div class="stat-label">覆盖建议类别</div><div class="stat-value">3<span class="unit">/ 14 个方向</span></div><div class="stat-note">11 个类别本周暂无新增</div></div><div class="stat"><div class="stat-label">本周声量最高</div><div class="stat-value text">自由心声</div><div class="stat-delta"><span class="delta up">↑ +4</span><span>较上周</span></div><div class="stat-note">4 条 · 占本周新增 57.1%</div></div></div><div class="card table-card"><div class="table-head"><h2>本周新增建议概览</h2><span>共 7 条 · 按建议方向汇总 · 占比 = 该方向新增 ÷ 本周新增总数</span></div><table class="grid"><thead><tr><th class="col-rank">#</th><th>建议方向</th><th class="num col-count">新增数量</th><th class="num col-pct">占比</th><th class="col-bar">声量分布</th><th class="delta-cell">环比</th></tr></thead><tbody><tr><td class="col-rank">1</td><td><div class="cat-cell"><a class="cat-link" href="#cat-13" title="查看「自由心声」明细">自由心声</a></div></td><td class="num col-count">4</td><td class="num col-pct">57.1%</td><td class="col-bar"><div class="mini-bar"><i style="width:100.0%"></i></div></td><td class="delta-cell"><span class="delta up">↑ +4</span></td></tr><tr><td class="col-rank">2</td><td><div class="cat-cell"><a class="cat-link" href="#cat-6" title="查看「美术与包装」明细">美术与包装</a></div></td><td class="num col-count">2</td><td class="num col-pct">28.6%</td><td class="col-bar"><div class="mini-bar"><i style="width:50.0%"></i></div></td><td class="delta-cell"><span class="delta up">↑ +2</span></td></tr><tr><td class="col-rank">3</td><td><div class="cat-cell"><a class="cat-link" href="#cat-9" title="查看「竞品对比」明细">竞品对比</a></div></td><td class="num col-count">1</td><td class="num col-pct">14.3%</td><td class="col-bar"><div class="mini-bar"><i style="width:25.0%"></i></div></td><td class="delta-cell"><span class="delta up">↑ +1</span></td></tr><tr class="zero"><td class="col-rank">4</td><td><div class="cat-cell"><span class="cat-name">整体体验</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">5</td><td><div class="cat-cell"><span class="cat-name">第一印象</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">6</td><td><div class="cat-cell"><span class="cat-name">核心乐趣</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">7</td><td><div class="cat-cell"><span class="cat-name">吐槽与不满</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">8</td><td><div class="cat-cell"><span class="cat-name">玩法与系统</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">9</td><td><div class="cat-cell"><span class="cat-name">游戏节奏与成长</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">10</td><td><div class="cat-cell"><span class="cat-name">付费体验</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">11</td><td><div class="cat-cell"><span class="cat-name">留存动力</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">12</td><td><div class="cat-cell"><span class="cat-name">发行与市场视角</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">13</td><td><div class="cat-cell"><span class="cat-name">产品优势</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr><tr class="zero"><td class="col-rank">14</td><td><div class="cat-cell"><span class="cat-name">改进建议</span></div></td><td class="num col-count">0</td><td class="num col-pct">0%</td><td class="col-bar"><div class="mini-bar"><i style="width:0.0%"></i></div></td><td class="delta-cell"><span class="delta flat">持平</span></td></tr></tbody><tfoot><tr><td colspan="2">合计</td><td class="num">7</td><td class="num">100.0%</td><td class="col-bar"></td><td class="delta-cell"><span class="delta up">↑ +7</span></td></tr></tfoot></table><div class="table-foot">环比对比上一存档周 2026W51 1214-1220（上周新增 0 条）。</div></div></section><section id="details" class="section"><div class="sec-title"><h2>分类建议明细</h2><span>共 3 个类别 · 7 条 · 按新增数量排序，序号保持收集表原样，不展示填写人</span></div><article class="card cat-card" id="cat-13"><div class="cat-top"><div class="cat-title"><span class="cat-rank">1.</span><h3>自由心声</h3><span class="cat-desc">不限主题，任何之前想说但没说的话，都可以写在这里。</span></div><div class="cat-pills"><span class="pill blue">4 条</span><span class="pill">较上周 <span class="delta up">↑ +4</span></span><span class="pill">占本周 57.1%</span></div></div><div class="voice"><div class="voice-head"><span class="serial">2026/12/22ZY76</span><span class="voice-time">12/22 17:02</span></div><p class="voice-summary"><span class="summary-label">总结</span>游戏社区环境（骗子广告、私信引流）</p><p class="voice-content">是否可以维护一下游戏社区环境，好多骗子打广告的，发私信来让关注他们社媒</p></div><div class="voice"><div class="voice-head"><span class="serial">2026/12/23ZY82</span><span class="voice-time">12/23 10:54</span></div><p class="voice-summary"><span class="summary-label">总结</span>背景音乐与音效</p><p class="voice-content">背景音乐是不是可以换一个    包括很多环节也缺少音效辅助情绪。</p></div><div class="voice"><div class="voice-head"><span class="serial">2026/12/23ZY24</span><span class="voice-time">12/23 17:32</span></div><p class="voice-summary"><span class="summary-label">总结</span>英雄差异与战斗表现（招数辨识、英雄立绘与付费）</p><p class="voice-content">对比LAST WAR，英雄之间没有做出差异感，特别是在战斗中基本很难分清谁是谁的招数，而且招数表现的效果也不太理想（具有一定局限性），而叠加每个英雄就是一个立绘，让玩家特别是核心男性玩家很难沉浸式去分析和体验不同英雄带来的体验，这样玩家就很难围绕英雄付费，而这其实应该是游戏比较核心提升战斗力的方式，也是比较的核心的玩法之一</p></div><div class="voice"><div class="voice-head"><span class="serial">2026/12/26ZY75</span><span class="voice-time">12/26 10:33</span></div><p class="voice-summary"><span class="summary-label">总结</span>UI 加载进度条（刚进游戏）</p><p class="voice-content">刚进游戏的UI加载进度条，看起来很古早，像是十年前/不用心设计的感觉，作为刚下进入游戏的第一道大门，比游戏新手教程还要更早的给玩家带来第一印象，建议优化下，Flame项目一直在做轻量化美术风格，可以改的更圆润或是有点卡通设计感，丧尸追着脑子吃还是什么的。</p></div></article><article class="card cat-card" id="cat-6"><div class="cat-top"><div class="cat-title"><span class="cat-rank">2.</span><h3>美术与包装</h3><span class="cat-desc">对题材、画面、角色、场景、UI 及整体风格有什么看法？</span></div><div class="cat-pills"><span class="pill blue">2 条</span><span class="pill">较上周 <span class="delta up">↑ +2</span></span><span class="pill">占本周 28.6%</span></div></div><div class="voice"><div class="voice-head"><span class="serial">2026/12/22MS36</span><span class="voice-time">12/22 17:19</span></div><p class="voice-summary"><span class="summary-label">总结</span>英雄设计（女英雄占比、英雄风格、首充英雄）</p><p class="voice-content">1. 内容优化建议：<br>游戏初期可适当增加女英雄的占比。<br>2. 现有英雄设计问题：<br>大部分英雄的形象风格与游戏整体调性不匹配，风格偏写实。<br>英雄设计缺乏吸引力，用户没有获取意愿，首充英雄的相关问题尤为突出。</p></div><div class="voice"><div class="voice-head"><span class="serial">2026/12/23MS50</span><span class="voice-time">12/23 10:51</span></div><p class="voice-summary"><span class="summary-label">总结</span>开场演出（丧尸追逐女警察桥段）</p><p class="voice-content">丧尸追逐女警察这里 最好能加个求救UI或惊吓表情之类的 强化一下情绪 也能起到视觉集中点的效果。</p></div></article><article class="card cat-card" id="cat-9"><div class="cat-top"><div class="cat-title"><span class="cat-rank">3.</span><h3>竞品对比</h3><span class="cat-desc">相比 Last War、Whiteout Survival 等产品，Flame 有哪些优势和差距？</span></div><div class="cat-pills"><span class="pill blue">1 条</span><span class="pill">较上周 <span class="delta up">↑ +1</span></span><span class="pill">占本周 14.3%</span></div></div><div class="voice"><div class="voice-head"><span class="serial">2026/12/22JP65</span><span class="voice-time">12/22 17:22</span></div><p class="voice-summary"><span class="summary-label">总结</span>英雄展示（Last War 实体模型旋转展示）</p><p class="voice-content">说一个细节，last war的英雄展示已经是实体模型 可以旋转展示了。</p></div></article></section></div><div class="tab-panel" id="panel-archive" role="tabpanel"><section class="section" style="margin-top:0"><div class="sec-title"><h2>历史存档</h2><span>已归档 2 周 · 每周自动存档，可切换查看任意一周</span></div><div class="card archive-card"><table class="grid archive-table"><thead><tr><th>周次</th><th>统计区间</th><th class="num col-count">新增建议</th><th class="col-cover">覆盖类别</th><th>声量最高类别</th><th class="delta-cell">查看</th></tr></thead><tbody><tr class="current"><td>2026W52 1221-1227</td><td>2026/12/21 – 2026/12/27</td><td class="num">7</td><td class="col-cover">3 / 14</td><td>自由心声（4 条）</td><td class="delta-cell"><span class="cur-tag">正在查看</span></td></tr><tr><td>2026W51 1214-1220</td><td>2026/12/14 – 2026/12/20</td><td class="num">0</td><td class="col-cover">0 / 14</td><td>—</td><td class="delta-cell"><a class="go" href="Flame产品真实心声周报_2026W51_1214-1220.html#archive">查看 →</a></td></tr></tbody></table></div></section></div><footer class="foot"><span>本报告由脚本自动生成 · 匿名填写，不展示填写人名称</span><span>统计区间 2026/12/21 – 2026/12/27（周一至周日，UTC+8）· 归档时间 2026-12-30 17:25</span></footer></div><dialog id="lightbox"><img id="lightbox-img" alt="截图大图"></dialog><script>
+(function(){
+  var dlg=document.getElementById('lightbox'), big=document.getElementById('lightbox-img');
+  if(dlg&&big&&typeof dlg.showModal==='function'){
+    document.querySelectorAll('.shots img').forEach(function(img){
+      img.addEventListener('click',function(){ big.src=img.src; big.alt=img.alt; dlg.showModal(); });
+    });
+    dlg.addEventListener('click',function(){ dlg.close(); });
+    dlg.addEventListener('close',function(){ big.removeAttribute('src'); });
+  }
+  var tabs=Array.prototype.slice.call(document.querySelectorAll('.tabs .tab'));
+  var panels={report:document.getElementById('panel-report'), archive:document.getElementById('panel-archive')};
+  function activate(name){
+    tabs.forEach(function(t){
+      var on=t.getAttribute('data-tab')===name;
+      t.classList.toggle('active',on);
+      t.setAttribute('aria-selected',on?'true':'false');
+    });
+    Object.keys(panels).forEach(function(k){ if(panels[k]) panels[k].classList.toggle('active',k===name); });
+  }
+  function currentTab(){
+    var a=document.querySelector('.tabs .tab.active');
+    return a?a.getAttribute('data-tab'):'report';
+  }
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){ activate(t.getAttribute('data-tab')); window.scrollTo(0,0); });
+  });
+  if(location.hash==='#archive') activate('archive');
+  var sel=document.getElementById('week-select');
+  if(sel){
+    sel.addEventListener('change',function(){
+      if(sel.value) location.href=sel.value+(currentTab()==='archive'?'#archive':'');
+    });
+  }
+})();
+</script></body></html>
